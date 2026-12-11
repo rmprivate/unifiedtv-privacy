@@ -3,9 +3,9 @@
 Privacy policy and data-handling notice for the **My UnifiedTV** app for Android TV
 and Fire TV (`it.rm.unifiedtv`), published as a static page.
 
-- **Published page:** `https://<your-user>.github.io/unifiedtv-privacy/`
-- **Contact:** [SUPPORT EMAIL]
-- **Last updated:** [DATE]
+- **Published page:** `https://myunifiedtv.com/`
+- **Contact:** `privacy@myunifiedtv.com`
+- **Last updated:** 11 December 2026
 
 The page contains the English policy followed by the Italian version
 (*Informativa sulla privacy*), because the app is distributed in Italy.
@@ -15,6 +15,8 @@ The page contains the English policy followed by the Italian version
 | File | Purpose |
 |---|---|
 | `index.html` | The whole policy, English + Italian, self-contained (no fonts, scripts or analytics loaded from third parties) |
+| `.nojekyll` | Empty, but required: a branch-based Pages deployment runs a Jekyll build through GitHub Actions unless this file is present. It is what lets Actions stay disabled while Pages still publishes |
+| `CNAME` | Custom domain, one line: `myunifiedtv.com`. Without it, Pages falls back to `rmprivate.github.io` |
 
 ## How this repo is maintained
 
